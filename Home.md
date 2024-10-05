@@ -1,1 +1,16 @@
-Welcome to the amplify-godot-engine wiki!
+# AWS Amplify for Godot Engine
+
+AWS Amplify for Godot Engine provides developers with GitHub template projects for Godot Engine with [AWS Amplify](https://docs.amplify.aws/react/how-amplify-works/concepts/) deployed services integration such as Amazon Cognito for authentication, Amazon Pinpoint for analytics, and Amazon SNS for notifications. By cloning these repositories, you can quickly quick-start a project with the necessary AWS backend services already configured and integrated, and leverage custom build images and sample build scripts to streamline the process of exporting the game engine application to a wide range of target platforms and devices supported by the chosen game engine.
+
+## Quick Start
+
+TODO
+
+## Resources
+
+| Name  | Description |
+| ------------- | ------------- |
+| AWS Amplify Godot Engine Plugin  | TODO  |
+| AWS Amplify Godot Engine Custom Build Image  | TODO  |
+| AWS Amplify Godot Engine Template  | TODO  |
+| AWS Amplify Godot Engine Sample  | TODO |
