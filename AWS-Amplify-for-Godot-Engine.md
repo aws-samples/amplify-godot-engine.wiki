@@ -1,10 +1,13 @@
 AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers with GitHub template projects for Godot Engine with [AWS Amplify](https://docs.amplify.aws/react/how-amplify-works/concepts/) deployed services integration such as Amazon Cognito for authentication, Amazon Pinpoint for analytics, and Amazon SNS for notifications. By cloning these repositories, you can quickly quick-start a project with the necessary AWS backend services already configured and integrated, and leverage custom build images and sample build scripts to streamline the process of exporting the game engine application to a wide range of target platforms and devices supported by the chosen game engine.
 
-## Quick Starts
+## Quick Start
 
 1. [Start a game from scratch](Start-a-new-game-from-a-template)
-2. [Deploy a 2D game sample]()
-3. [Deploy a 3D game sample]()
+
+## Samples
+
+1. [Deploy a 2D game sample]()
+2. [Deploy a 3D game sample]()
 
 ## Resources
 
