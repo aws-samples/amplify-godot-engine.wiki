@@ -9,7 +9,7 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 
 ## Labs
 
-1. [Build the sample game from the template](Build-the-single-player-game-sample-from-the-template)
+1. [Build the sample from the template](Build-the-sample-from-the-template)
 
 ## Resources
 
