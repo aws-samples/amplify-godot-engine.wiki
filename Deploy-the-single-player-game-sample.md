@@ -19,8 +19,8 @@ Select GitHub. After you give Amplify access to your GitHub account via the popu
 
 <!---------------------------------[ Buttons ]--------------------------------->
 
-[Create Button]: https://img.shields.io/badge/Create_repository_from_template-000000?style=for-the-badge&logoColor=white&logo=github
-[Create Link]: https://github.com/new?template_name=amplify-godot-engine-template&template_owner=aws-samples&name=amplify-godot-engine-template&description=My%20Amplify%20Gen%202%20Godot%20Engine%20Application
+[Create Button]: https://img.shields.io/badge/Create_repository_from_sample-000000?style=for-the-badge&logoColor=white&logo=github
+[Create Link]: https://github.com/new?template_name=amplify-godot-engine-sample&template_owner=aws-samples&name=amplify-godot-engine-sample&description=My%20Amplify%20Gen%202%20Godot%20Engine%20Application
 
 [Deploy Button]: https://img.shields.io/badge/Deploy_to_AWS-412A6A?style=for-the-badge&logoColor=white&logo=awsamplify
 [Deploy Link]: https://console.aws.amazon.com/amplify/create/repo-branch
