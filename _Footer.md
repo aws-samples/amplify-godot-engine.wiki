@@ -1,5 +1,1 @@
-# [AWS for Games](https://aws.amazon.com/gametech/)
-
-Game developers are embracing industry-wide transformation, with studios pushing the latest technology boundaries and delivering continuously updated gaming experiences that scale to tens of millions of players. AWS for Games aligns purpose-built game  development capabilities – including AWS services, AWS solutions, and AWS Partners – against six solution areas to help developers build, run, and grow their games: [Cloud Game Development](https://aws.amazon.com/gametech/remote-game-production/), [Game Servers](https://aws.amazon.com/gametech/game-servers-networking/), [Live Operations](https://aws.amazon.com/gametech/liveops/), [Game Analytics](https://aws.amazon.com/gametech/analytics/), [Game Security](https://aws.amazon.com/gametech/security/), and [AI & Machine Learning](https://aws.amazon.com/gametech/ai-machine-learning/).
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/BKVVQSYSO00/0.jpg)](https://www.youtube.com/watch?v=BKVVQSYSO00)
+lll
