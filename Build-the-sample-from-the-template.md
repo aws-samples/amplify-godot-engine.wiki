@@ -9,7 +9,7 @@ Use our starter template to create a repository in your GitHub account. This tem
 
 Use the form in GitHub to finalize your repo's creation.
 
-## 2. Deploy the template
+## 2. Deploy to AWS
 
 Now that the repository has been created, deploy it with Amplify.
 
