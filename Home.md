@@ -11,6 +11,6 @@ TODO
 | Name  | Description |
 | ------------- | ------------- |
 | [AWS Amplify Godot Engine Plugin](https://github.com/aws-samples/amplify-godot-engine-plugin)  | TODO  |
-| AWS Amplify Godot Engine Custom Build Image  | TODO  |
-| AWS Amplify Godot Engine Template  | TODO  |
-| AWS Amplify Godot Engine Sample  | TODO |
+| [AWS Amplify Godot Engine Custom Build Image](https://github.com/aws-samples/amplify-godot-engine-custom-build-image)  | TODO  |
+| [AWS Amplify Godot Engine Template](https://github.com/aws-samples/amplify-godot-engine-template)  | TODO  |
+| [AWS Amplify Godot Engine Sample](https://github.com/aws-samples/amplify-godot-engine-sample)  | TODO |
