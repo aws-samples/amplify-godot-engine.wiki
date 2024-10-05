@@ -4,15 +4,5 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 
 ## Quick Starts
 
-1. [Start a game from scratch](Create-a-new-game-from-a-template)
-2. [Deploy a 2D game sample]()
-3. [Deploy a 3D game sample]()
-
-## Resources
-
-| Name  | Description |
-| ------------- | ------------- |
-| [Plugin](https://github.com/aws-samples/amplify-godot-engine-plugin)  | TODO  |
-| [Custom Build Image](https://github.com/aws-samples/amplify-godot-engine-custom-build-image)  | TODO  |
-| [Template](https://github.com/aws-samples/amplify-godot-engine-template)  | TODO  |
-| [Sample](https://github.com/aws-samples/amplify-godot-engine-sample)  | TODO |
+1. [Create a new game from a template](Create-a-new-game-from-a-template)
+2. [Deploy a single player sample](Deploy-a-single-player-sample)

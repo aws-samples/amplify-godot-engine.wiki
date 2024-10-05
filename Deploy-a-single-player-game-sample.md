@@ -1,0 +1,26 @@
+We've created a starter Godot Engine application to help get started faster. It used the [First 3D Game](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/) presented on the Godot Engine documentation. First, you will create a repository in your GitHub account using our starter Godot Engine template.
+Quick Start
+
+## 1. Create the repository
+
+Use our starter template to create a repository in your GitHub account. This template scaffolds Godot Engine starter project with Amplify back-end capabilities.
+
+[![Create Button]][Create Link]
+
+Use the form in GitHub to finalize your repo's creation.
+
+## 2. Deploy the template
+
+Now that the repository has been created, deploy it with AWS Amplify.
+
+[![Deploy Button]][Deploy Link]
+
+Select GitHub. After you give Amplify access to your GitHub account via the popup window, pick the repository and main branch to deploy. Make no other changes and click through the flow to Save and deploy.
+
+<!---------------------------------[ Buttons ]--------------------------------->
+
+[Create Button]: https://img.shields.io/badge/Create_repository_from_template-000000?style=for-the-badge&logoColor=white&logo=github
+[Create Link]: https://github.com/new?template_name=amplify-godot-engine-template&template_owner=aws-samples&name=amplify-godot-engine-template&description=My%20Amplify%20Gen%202%20Godot%20Engine%20Application
+
+[Deploy Button]: https://img.shields.io/badge/Deploy_to_AWS-412A6A?style=for-the-badge&logoColor=white&logo=awsamplify
+[Deploy Link]: https://console.aws.amazon.com/amplify/create/repo-branch
