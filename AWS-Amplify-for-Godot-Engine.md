@@ -2,7 +2,7 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 
 ## Quick Starts
 
-1. [Start a game from scratch]()
+1. [Start a game from scratch](Start-a-new-game-from-a-template)
 2. [Deploy a 2D game sample]()
 3. [Deploy a 3D game sample]()
 
