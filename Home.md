@@ -4,12 +4,16 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 
 ## Quickstarts
 
-1. [Create a new game](Create-a-new-game)
-2. [Deploy a game with a web site](Deploy-a-game-and-a-website)
+| Name  | Description |
+| ------------- | ------------- |
+| [Create a new game](Create-a-new-game) | A quick start guide for creating a Godot Engine game project with a pre-configured Amplify backend by leveraging a GitHub repository template and deploying it using AWS Amplify. |
+| [Deploy a game with a web site](Deploy-a-game-and-a-website) | A quick start guide for creating a Godot Engine game project and a web site with a pre-configured Amplify backend by leveraging a GitHub repository template and deploying it using AWS Amplify.  | 
 
 ## Labs
 
-1. [Build a leaderboard](Build-a-leaderboard)
+| Name  | Description |
+| ------------- | ------------- |
+| [Build a leaderboard](Build-a-leaderboard) | The content provides a step-by-step guide on how to create a leaderboard feature for a Godot Engine game using AWS Amplify. It covers various aspects such as setting up a GitHub repository, deploying the game on AWS Amplify, integrating authentication, creating the leaderboard, exporting the game for multiple platforms, attracting new players, and extending the game with custom features using AWS CDK. Throughout the guide, the developer experience and business value of using AWS Amplify are highlighted. |
 
 ## Resources
 
