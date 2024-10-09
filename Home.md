@@ -4,12 +4,12 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 
 ## Quick Starts
 
-1. [Create a new game from the template](Create-a-new-game-from-the-template)
-2. [Deploy the single player game sample](Deploy-the-single-player-game-sample)
+1. [Create a new game](Create-a-new-game)
+2. [Deploy a game with a web site](Deploy-a-game-and-a-web-site)
 
 ## Labs
 
-1. [Build a leaderboard from the template](Build-a-leaderboard-from-the-template)
+1. [Build a leaderboard](Build-a-leaderboard)
 
 ## Resources
 
