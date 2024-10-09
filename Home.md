@@ -5,7 +5,7 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 ## Quick Starts
 
 1. [Create a new game](Create-a-new-game)
-2. [Deploy a game with a web site](Deploy-a-game-and-a-web-site)
+2. [Deploy a game with a web site](Deploy-a-game-and-a-website)
 
 ## Labs
 
