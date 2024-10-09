@@ -136,3 +136,11 @@ AWS Amplify is built on and can be easily extended with [AWS Cloud Development K
 **_Developer Experience_**: Provides the ability to extend the backend with custom features using the AWS Cloud Development Kit (AWS CDK).
 
 **_Business Value_**: Enables you to build and deploy custom backend components, unlocking endless possibilities for feature expansion and game enhancement.
+
+<!---------------------------------[ Buttons ]--------------------------------->
+
+[Create Button]: https://img.shields.io/badge/Create_repository_from_template-000000?style=for-the-badge&logoColor=white&logo=github
+[Create Link]: https://github.com/new?template_name=amplify-godot-engine-template&template_owner=aws-samples&name=amplify-godot-engine-template&description=My%20Amplify%20Gen%202%20Godot%20Engine%20Application
+
+[Deploy Button]: https://img.shields.io/badge/Deploy_to_AWS-412A6A?style=for-the-badge&logoColor=white&logo=awsamplify
+[Deploy Link]: https://console.aws.amazon.com/amplify/create/repo-branch
