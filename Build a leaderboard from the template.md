@@ -1,0 +1,118 @@
+In today's gaming landscape, the inclusion of robust multiplayer features has become a key factor in driving a title's commercial success and longevity. One of the core elements that enhances the multiplayer experience is the implementation of a leaderboard system, allowing players to track their progress, compare their skills against others, and strive for top rankings.
+
+In this lab, we will walk through the process of creating a leaderboard for a a single player game. We will cover the essential components, design considerations, and the technical implementation using a popular the Godot Engine and AWS Amplify. By the end of this lab, you will have a solid understanding of the steps involved in building a scalable and engaging leaderboard feature that can elevate your multiplayer game experience.
+
+
+## 1. Create the repository
+
+First, we'll leverage the [AWS Amplify Godot Engine Template](https://github.com/aws-samples/amplify-godot-engine-template), which includes a game already cnfigured with a web export. This allows us to quickly set up our development environment and get a working version of the game deployed, saving us valuable time and resources. 
+
+[![Create Button]][Create Link]
+
+Use the form in GitHub to finalize your repo's creation.
+
+[VIDEO 1](
+    Create a new repository from the template
+)
+
+## 2. Deploy the template
+
+By linking our new repository to an AWS Amplify project, we can seamlessly manage the backend infrastructure and streamline the deployment process, ensuring a consistent and reliable game experience for our players.
+
+Now that the repository has been created, deploy it with Amplify.
+
+[![Deploy Button]][Deploy Link]
+
+Select GitHub. After you give Amplify access to your GitHub account via the popup window, pick the repository and main branch to deploy. Make no other changes and click through the flow to Save and deploy.
+
+[VIDEO 2](
+    1. Create an AWS Account ()
+    2. Connect AWS Amplify to your Github account
+    3. Deploy the create repo in your AWS environment
+)
+
+## 3. Authenticate your players
+
+Implementing authentication is a crucial step in enhancing user engagement and security. By integrating authentication features into our game, we can unlock personalized experiences, such as leaderboards, achievements, and even in-game purchases tied to individual player accounts. This not only improves the overall player experience but also enables us to gather valuable user data and insights, which can inform our future content and feature development.
+
+[VIDEO 3.1](
+    1. Create a user in AWS Amplify Backoffice
+    2. Enable authentication in the backend client code
+)
+
+With the Amplify app now configured for authentication, we can use the provided [AWS Amplify Godot Engine Plugin](https://github.com/aws-samples/amplify-godot-engine-plugin) and leverage the built-in functions to handle authentication requests from my Godot game client. 
+
+First, I'll create a login form that will call those functions. Once both the Amplify app and the Godot client are configured to use authentication, I can commit the changes to the repository, which will trigger an automatic build of my game. Now, players will need to authenticate to access the game, and I'll be able to leverage their usernames for various purposes.
+
+[VIDEO 3.2](
+    1. Create a user in AWS Amplify Backoffice
+    2. Enable authentication in the backend client code
+    3. Create the authentication form in the game
+)
+
+AWS Amplify offers a wide range of authentication capabilities. You can find how to setup your specific requirements in the [AWS Amplify Documentation authentication section](https://docs.amplify.aws/react/build-a-backend/auth/) or dive even deeper into [Amazon Cognito](https://docs.aws.amazon.com/cognito/), AWS identity management which is used under the hood.
+
+
+## 4. Create the leaderboard
+
+Integrating a leaderboard feature is a powerful way to drive player engagement and competition. By allowing users to track their progress, compare their skills against others, and strive for top rankings, we can encourage repeat play sessions and foster a thriving community around our game. The Amplify platform provides us with the necessary tools to set up the backend infrastructure and connect it to our game client, making the implementation process streamlined and efficient.
+
+AWS Amplify offers persistence capabilities that do not require to know backed programming nor databses. It uses a simple schema to describe the data you want to store and persist on your backend. We will create a leaderboard object to store a player name and score.
+This can be done very easily by updateing the schema with 2 lines of code and absolutly no backend programming knowledge.
+
+[VIDEO 4.1](
+    1. Create the leaderboard data type
+    2. Deploy the data type in the bacend
+    3. Explore the created resources in the AWS Concole
+)
+
+Now we have created our leaderboard capability, we are going to update our client code to send players score to the backend after each session.
+
+[VIDEO 4.2](
+    1. Send score to the backend
+)
+
+Our players score are now stored in our backend. To finalize the feature and create a competitive environment, we need to disply the leaderboard in the game.
+
+[VIDEO 4.3](
+    1. Create the leaderboard in the game
+)
+
+AWS Amplify offers a advanced of data persistence capabilities. You can find how to setup your specific requirements in the [AWS Amplify Documentation data section](https://docs.amplify.aws/react/build-a-backend/data/) or dive even deeper into [Amazon DynamoDB](https://docs.aws.amazon.com/dynamodb/) AWS key-value and document database service and [Amazon AppSync](https://docs.aws.amazon.com/appsync/) AWS GraphQL and Pub/Sub service, which are used for API and Persistence features under the hod.
+
+## 5. Export the game for other platforms
+
+We know Web is not the preferred platform for indie games. The ability to build our game for multiple platforms is crucial for expanding our user base and maximizing revenue opportunities. By leveraging Amplify's platform-agnostic approach, we can easily configure our build process for different target platforms, such as mobile and desktop. This not only allows us to reach a wider audience but also ensures a consistent user experience across all devices, further strengthening our game's brand and player loyalty.
+
+[VIDEO 5](
+    1. Update the build scripts
+    2. Deply the new version
+    3. Download a MAc, Windos or Linux version
+    4. Play the game with the downloaded version
+)
+
+AWS Amplify offers a advanced of object storage capabilities. You can find how to setup your specific requirements in the [AWS Amplify Documentation storage section](https://docs.amplify.aws/react/build-a-backend/storage/) or dive even deeper into [Amazon S3](https://docs.aws.amazon.com/s3"/) AWS object storage service and [Amazon CloudFront](https://aws.amazon.com/cloudfront/) AWS content delivery network (CDN) service, which are used by AW Amplify for object storage and hosting features under the hood.
+
+## 6. Attract new players
+
+Congratulations, you have created your first multiplayer feature with AWS Amplify and the Godot Engine!
+
+You have learn how to handle authentication, persist data and store your game build on AWS in few clicks or line of code.
+
+You have seen that AWS Amplify offers web hosting capabilities out of the box. You can now try to attract new players in your game by creating a web site and showing the leaderboard to invite new players to join your game and squash the most creeps they can!.
+
+We have created a full working sample to help you build you web site and display the leaderboard in the web application. You just have to deploy the [AWS Amplify Godot Engine Sample](https://github.com/aws-samples/amplify-godot-engine-sample) to understand how your can create you own.
+
+## 7. Extend the game with custom features
+
+AWS Amplify offers [various tutorial](https://docs.amplify.aws/react/build-a-backend/add-aws-services/) to add more features to your backend.
+
+AWS Amplify is built on and can be easily extended with [AWS Cloud Development Kit (AWS CDK)](https://docs.aws.amazon.com/cdk/v2/guide/home.html). The AWS CDK is an open-source software development framework for defining cloud infrastructure in code and provisioning it through AWS CloudFormation. You can also create your own backend compoents with AWS CDK and deploy them with AWS Amplify.
+
+<!---------------------------------[ Buttons ]--------------------------------->
+
+[Create Button]: https://img.shields.io/badge/Create_repository_from_template-000000?style=for-the-badge&logoColor=white&logo=github
+[Create Link]: https://github.com/new?template_name=amplify-godot-engine-template&template_owner=aws-samples&name=amplify-godot-engine-template&description=My%20Amplify%20Gen%202%20Godot%20Engine%20Application
+
+[Deploy Button]: https://img.shields.io/badge/Deploy_to_AWS-412A6A?style=for-the-badge&logoColor=white&logo=awsamplify
+[Deploy Link]: https://console.aws.amazon.com/amplify/create/repo-branch
