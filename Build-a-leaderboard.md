@@ -30,6 +30,8 @@ Select GitHub. After you give Amplify access to your GitHub account via the popu
     3. Deploy the create repo in your AWS environment
 )
 
+AWS Amplify does not support building Godot Engine application by default. Nevertheless, AWS Ampify is offering the option to use a [custom build image](https://docs.aws.amazon.com/amplify/latest/userguide/custom-build-image.html) for your application. [AWS Amplify Godot Engine Custom Build Image](https://github.com/aws-samples/amplify-godot-engine-custom-build-image), is a project made to build and deploy custom build image for the Godot Engine. 
+
 ## 3. Authenticate your players (Auth)
 
 Implementing authentication is a crucial step in enhancing user engagement and security. By integrating authentication features into our game, we can unlock personalized experiences, such as leaderboards, achievements, and even in-game purchases tied to individual player accounts. This not only improves the overall player experience but also enables us to gather valuable user data and insights, which can inform our future content and feature development.
