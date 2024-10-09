@@ -34,11 +34,11 @@ Select GitHub. After you give Amplify access to your GitHub account via the popu
     3. Deploy the create repo in your AWS environment
 )
 
+AWS Amplify does not support building Godot Engine application by default. Nevertheless, AWS Ampify is offering the option to use a [custom build image](https://docs.aws.amazon.com/amplify/latest/userguide/custom-build-image.html) for your application. [AWS Amplify Godot Engine Custom Build Image](https://github.com/aws-samples/amplify-godot-engine-custom-build-image), is a project made to build and deploy custom build image for the Godot Engine.
+
 **_Developer Experience_**: Offers a seamless deployment process by connecting the repository to an AWS Amplify project, managing the backend infrastructure.
 
 **_Business Value_**: Ensures a consistent and reliable game experience for players, freeing up development resources to focus on game features.
-
-AWS Amplify does not support building Godot Engine application by default. Nevertheless, AWS Ampify is offering the option to use a [custom build image](https://docs.aws.amazon.com/amplify/latest/userguide/custom-build-image.html) for your application. [AWS Amplify Godot Engine Custom Build Image](https://github.com/aws-samples/amplify-godot-engine-custom-build-image), is a project made to build and deploy custom build image for the Godot Engine.
 
 ## 3. Authenticate your players (Auth)
 
