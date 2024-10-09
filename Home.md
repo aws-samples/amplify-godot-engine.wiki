@@ -26,4 +26,4 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 
 ## Discussions
 
-If you have a question or you want to discuss with the AWS Amplify for Godot Engine community go to the main [discussions](https://github.com/aws-samples/amplify-godot-engine/discussions) channel.
+If you have a question or you want to discuss with the AWS Amplify for Godot Engine community go to the main project [discussions](https://github.com/aws-samples/amplify-godot-engine/discussions) channels.

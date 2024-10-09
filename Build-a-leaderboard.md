@@ -1,10 +1,10 @@
 In today's gaming landscape, the inclusion of robust multiplayer features has become a key factor in driving a title's commercial success and longevity. One of the core elements that enhances the multiplayer experience is the implementation of a leaderboard system, allowing players to track their progress, compare their skills against others, and strive for top rankings.
 
-In this lab, we will walk through the process of creating a leaderboard for a a single player game. We will cover the essential components, design considerations, and the technical implementation using the Godot Engine and AWS Amplify. By the end of this lab, you will have a solid understanding of the steps involved in building a scalable and engaging leaderboard feature that can elevate your multiplayer game experience.
+In this lab, you will walk through the process of creating a leaderboard for a a single player game. You will cover the essential components, design considerations, and the technical implementation using the Godot Engine and AWS Amplify. By the end of this lab, you will have a solid understanding of the steps involved in building a scalable and engaging leaderboard feature that can elevate your multiplayer game experience.
 
 ## 1. Create the GitHub repository
 
-First, we'll leverage the [AWS Amplify Godot Engine Template](https://github.com/aws-samples/amplify-godot-engine-template), which includes a game already configured with a web export. This allows us to quickly set up our development environment and get a working version of the game deployed, saving us valuable time and resources.
+First, you'll leverage the [AWS Amplify Godot Engine Template](https://github.com/aws-samples/amplify-godot-engine-template), which includes a game already configured with a web export. This allows us to quickly set up our development environment and get a working version of the game deployed, saving us valuable time and resources.
 
 [![Create Button]][Create Link]
 
@@ -34,7 +34,7 @@ Select GitHub. After you give Amplify access to your GitHub account via the popu
     3. Deploy the create repo in your AWS environment
 )
 
-AWS Amplify does not support building Godot Engine application by default. Nevertheless, AWS Ampify is offering the option to use a [custom build image](https://docs.aws.amazon.com/amplify/latest/userguide/custom-build-image.html) for your application. [AWS Amplify Godot Engine Custom Build Image](https://github.com/aws-samples/amplify-godot-engine-custom-build-image), is a project made to build and deploy custom build image for the Godot Engine.
+AWS Amplify does not support building Godot Engine application by default. Nevertheless, AWS Ampify is offering the option to use a custom build image for your application.  [AWS Amplify Godot Engine Custom Build Image](https://github.com/aws-samples/amplify-godot-engine-custom-build-image) is a project made to build and deploy custom build image for the Godot Engine. You can find all available AWS Amplify Godot Engine images in the [AWS Elastic Container Registry (ECR) Public Gallery](https://gallery.ecr.aws/f7u9w0t1/amplify-godot-engine/).
 
 **_Developer Experience_**: Offers a seamless deployment process by connecting the repository to an AWS Amplify project, managing the backend infrastructure.
 
@@ -49,7 +49,7 @@ Implementing authentication is a crucial step in enhancing user engagement and s
     2. Enable authentication in the backend client code
 )
 
-With the Amplify app now configured for authentication, we can use the provided [AWS Amplify Godot Engine Plugin](https://github.com/aws-samples/amplify-godot-engine-plugin) and leverage the built-in functions to handle authentication requests from my Godot game client.
+With the Amplify app now configured for authentication, you can use the provided [AWS Amplify Godot Engine Plugin](https://github.com/aws-samples/amplify-godot-engine-plugin) and leverage the built-in functions to handle authentication requests from my Godot game client.
 
 First, I'll create a login form that will call those functions. Once both the Amplify app and the Godot client are configured to use authentication, I can commit the changes to the repository, which will trigger an automatic build of my game. Now, players will need to authenticate to access the game, and I'll be able to leverage their usernames for various purposes.
 
