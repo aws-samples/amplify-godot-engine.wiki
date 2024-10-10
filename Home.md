@@ -6,14 +6,14 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 
 | Name  | Description |
 | ------------- | ------------- |
-| [Create a new game](Create-a-new-game) | A quick start guide for creating a Godot Engine game project with a pre-configured Amplify backend by leveraging a GitHub repository template and deploying it using AWS Amplify. |
+| [Start a new game](Start-a-new-game) | A quick start guide for creating a Godot Engine game project with a pre-configured Amplify backend by leveraging a GitHub repository template and deploying it using AWS Amplify. |
 | [Deploy a game with a web site](Deploy-a-game-and-a-website) | A quick start guide for creating a Godot Engine game project and a web site with a pre-configured Amplify backend by leveraging a GitHub repository template and deploying it using AWS Amplify.  | 
 
 ## Labs
 
 | Name  | Description |
 | ------------- | ------------- |
-| [Build a leaderboard](Build-a-leaderboard) | A lab providing a step-by-step guide on how to create a leaderboard feature for a Godot Engine game using AWS Amplify. It covers various aspects such as setting up a GitHub repository, deploying the game on AWS Amplify, integrating authentication, creating the leaderboard, exporting the game for multiple platforms, attracting new players, and extending the game with custom features using AWS CDK. Throughout the guide, the developer experience and business value of using AWS Amplify are highlighted. |
+| [Create a leaderboard](Create-a-leaderboard) | A lab providing a step-by-step guide on how to create a leaderboard feature for a Godot Engine game using AWS Amplify. It covers various aspects such as setting up a GitHub repository, deploying the game on AWS Amplify, integrating authentication, creating the leaderboard, exporting the game for multiple platforms, attracting new players, and extending the game with custom features using AWS CDK. Throughout the guide, the developer experience and business value of using AWS Amplify are highlighted. |
 
 ## Resources
 
