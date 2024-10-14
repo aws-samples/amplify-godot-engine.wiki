@@ -10,9 +10,7 @@ First, you'll leverage the [AWS Amplify Godot Engine Template](https://github.co
 
 Use the form in GitHub to finalize your repo's creation.
 
-[VIDEO 1](
-    Create a new repository from the template
-)
+[![Create the GitHub repository](Videos/Create the GitHub repository.jpg)](Videos/Create the GitHub repository.mp4)
 
 **_Developer Experience_**: Provides a pre-configured template to quickly set up a Godot Engine game with a web export, streamlining the development process.
 
