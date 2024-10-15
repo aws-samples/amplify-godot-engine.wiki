@@ -28,3 +28,9 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 ## Discussions
 
 If you have a question or you want to discuss with the AWS Amplify for Godot Engine community go to the main project [discussions](https://github.com/aws-samples/amplify-godot-engine/discussions) channels.
+
+## Pricing
+
+You can find all details on AWS Amplify pricing model [here](https://aws.amazon.com/amplify/pricing/).
+
+AWS Amplify has a Free Tier which makes low traffic applications very cost effective.
