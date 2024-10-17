@@ -1,9 +1,11 @@
-We've created a starter Godot Engine application to help get started faster. It used the [First 3D Game](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/) presented on the Godot Engine documentation. First, you will create a repository in your GitHub account using our starter Godot Engine template.
-Quick Start
+We've created a starter Godot Engine application to help you get started faster. 
+It uses the [First 3D Game](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/) presented in the Godot Engine documentation. 
+First, you will create a repository in your own GitHub account, using our starter Godot Engine template.
 
 ## 1. Create the GitHub repository
 
-Use our starter template to create a repository in your GitHub account. This template scaffolds Godot Engine starter project with Amplify back-end capabilities.
+Use our starter template to create a repository in your GitHub account. 
+This template scaffolds Godot Engine starter project with Amplify back-end capabilities.
 
 [![Create Button]][Create Link]
 
