@@ -20,7 +20,7 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 
 | Name  | Description |
 | ------------- | ------------- |
-| [Plugin](https://github.com/aws-samples/amplify-godot-engine-plugin)  | The repository provides a Godot Engine plugin to interact with AWS Ampliyf provionned AWS resources |
+| [Plugin](https://github.com/aws-samples/amplify-godot-engine-plugin)  | The repository provides a Godot Engine plugin to interact with AWS Amplify provisioned AWS resources |
 | [Custom Build Image](https://github.com/aws-samples/amplify-godot-engine-custom-build-image)  | The repository provides an AWS Amplify custom build image to build, export and deploy Godot Engine projects on AWS |
 | [Template](https://github.com/aws-samples/amplify-godot-engine-template)  | The repository provides an AWS Amplify simple Godot Engine project to get started with building, exporting and deploying Godot Engine projects on AWS  |
 | [Sample](https://github.com/aws-samples/amplify-godot-engine-sample)  | The repository provides an AWS Amplify advanced Godot Engine project to get started with building, exporting and deploying mixed Web and Godot Engine projects on AWS |
@@ -31,7 +31,7 @@ If you have a question or you want to discuss with the AWS Amplify for Godot Eng
 
 ## Pricing
 
-You can find all details on AWS Amplify pricing model [here](https://aws.amazon.com/amplify/pricing/).
+You can find all details on the AWS Amplify pricing model [here](https://aws.amazon.com/amplify/pricing/).
 
 AWS Amplify has a Free Tier which makes low traffic applications very cost effective.
 
