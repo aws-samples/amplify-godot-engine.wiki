@@ -15,7 +15,7 @@ This template scaffolds your Godot Engine starter project with Amplify back-end 
 
 Use the form in GitHub to finalize your repo's creation.
 
-![Test](Images/create-repository.jpg)
+![Test](Images/create-repository.png)
 
 ## 2. Deploy with AWS Amplify
 
