@@ -9,7 +9,7 @@ First, you will create a repository in your own GitHub account, using our starte
 Use our starter template to create a repository in your GitHub account. 
 This template scaffolds your Godot Engine starter project with Amplify back-end capabilities.
 
-[![Create Button]][Create Link]
+[![Create Button]][Create Link] (Open the link in a new tab)
 
 Use the form in GitHub to finalize your repo's creation.
 
@@ -17,7 +17,7 @@ Use the form in GitHub to finalize your repo's creation.
 
 Now that the repository has been created, deploy it with Amplify.
 
-[![Deploy Button]][Deploy Link]
+[![Deploy Button]][Deploy Link] 
 
 Select GitHub. After you give Amplify access to your GitHub account via the popup window, pick the repository and ```main``` branch to deploy. Make no other changes and click through the flow to Save and deploy.
 
