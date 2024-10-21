@@ -15,6 +15,8 @@ This template scaffolds your Godot Engine starter project with Amplify back-end 
 
 Use the form in GitHub to finalize your repo's creation.
 
+![Test](Images/create-repository.jpg)
+
 ## 2. Deploy with AWS Amplify
 
 Now that the repository has been created, deploy it with Amplify.
@@ -22,8 +24,6 @@ Now that the repository has been created, deploy it with Amplify.
 [![Deploy Button]][Deploy Link] 
 
 Select GitHub. After you give Amplify access to your GitHub account via the popup window, pick the repository and ```main``` branch to deploy. Make no other changes and click through the flow to Save and deploy.
-
-<video aria-label="Video - Deploy the starter app" style="width: 100%;" class="video" loop="" playsinline="" controls=""><source src="deploy.mp4"></video>
 
 <!---------------------------------[ Buttons ]--------------------------------->
 
