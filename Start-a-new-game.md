@@ -11,11 +11,13 @@ This template scaffolds your Godot Engine starter project with Amplify back-end 
 
 [![Create Button]][Create Link]
 
-(Open the link in a new tab to keep this page visible)
+_Note: Open the link in a new tab to keep this page visible_
 
 Use the form in GitHub to finalize your repo's creation.
 
-![Test](Images/create-repository.png)
+![](Images/create-repository.png)
+
+Choose an owner and change the project description with whatever you want and Click on the Create Repository button.
 
 ## 2. Deploy with AWS Amplify
 
@@ -23,7 +25,49 @@ Now that the repository has been created, deploy it with Amplify.
 
 [![Deploy Button]][Deploy Link] 
 
-Select GitHub. After you give Amplify access to your GitHub account via the popup window, pick the repository and ```main``` branch to deploy. Make no other changes and click through the flow to Save and deploy.
+_Note 1: You should [create an AWS](https://signin.aws.amazon.com/signup?request_type=register) account and [log-in](https://console.aws.amazon.com/console/home) before deploying the repository on AWS Amplify._
+
+_Note 2: Open the link in a new tab to keep this page visible_
+
+### 2.1. Open the AWS Amplify console
+
+Select GitHub. After you give Amplify access to your GitHub account via the popup window, pick the repository and ```main``` branch to deploy. Make no other changes and click through the flow to Save and deploy. Click on the "Next" button.
+
+![](Images/deploy-aws.png)
+
+### 2.2. Select the GitHub repository
+
+Select the GitHub repository you have just created. If the project does not appear, you should update your GitHub authorizations and add the newly created project to your GitHub permissions. Click on the "Next" button.
+
+![](Images/select-repository.png)
+
+### 2.3. Select a custom build image
+
+Copy the latest Godot Engine build image: ```public.ecr.aws/f7u9w0t1/amplify-godot-engine:4.3``` in the application advanced settings. Click on the "Next" button.
+
+![](Images/select-custom-build-image.png)
+
+Note: You can choose other Godot Engine Custom Build Images from the [AWS ECR repository](https://gallery.ecr.aws/f7u9w0t1/amplify-godot-engine/).
+
+### 2.3. Review settings and deploy game
+
+Review all the settings, check the custom build image. Click on the "Save and Deploy" button.
+
+![](Images/review-settings-and-deploy-game.png)
+
+## 3. View deployed game
+
+When the build completes, visit the newly deployed branch by selecting "Visit deployed URL". 
+
+![](Images/visit-deployed-url.png)
+
+Since the build deployed the First 3D game tutorial, you will be able to play to "Squash the Creeps". 
+
+![](Images/play-the-game.png)
+
+## 4. Next steps
+
+- [Deploy a game and a web site](Deploy-a-game-and-a-website)
 
 <!---------------------------------[ Buttons ]--------------------------------->
 
