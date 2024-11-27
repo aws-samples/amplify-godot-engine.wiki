@@ -1,8 +1,8 @@
+# Start a New Game - Quickstart
+
 We've created a starter Godot Engine application to help you get started faster. 
 It uses the [First 3D Game](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/) presented in the Godot Engine documentation. 
 First, you will create a repository in your own GitHub account, using our starter Godot Engine template.
-
-# Quick Start
 
 ## 1. Create the GitHub repository
 
@@ -23,7 +23,7 @@ Choose an owner and change the project description with whatever you want and Cl
 
 Now that the repository has been created, deploy it with Amplify.
 
-[![Deploy Button]][Deploy Link] 
+[![Deploy Button]][Deploy Link]
 
 _Note 1: You should [create an AWS](https://signin.aws.amazon.com/signup?request_type=register) account and [log-in](https://console.aws.amazon.com/console/home) before deploying the repository on AWS Amplify._
 
