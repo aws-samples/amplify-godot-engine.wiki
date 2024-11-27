@@ -9,22 +9,20 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 | [Start a new game](./Quickstarts/Start-a-New-Game.md) | A quickstart guide to create a pre-configured AWS Amplify project with a Godot Engine game by leveraging a GitHub repository template and deploying it using AWS Amplify. |
 | [Deploy a sample game](./Quickstarts/Deploy-a-Sample-Game.md) | A quickstart guide to create a pre-configured AWS Amplify projects with a Godot Engine game by leveraging a GitHub repository sample branch and deploying it using AWS Amplify. | 
 
-[comment]: <> ## Labs
+<!-- ## Labs -->
 
-[comment]: <> | Name |Description |
-[comment]: <> | ------------- | ------------- |
-[comment]: <> |  [Sign-Up, Sign-In and Sign-Out](./Labs/Sign-Up-Sign-In-and-Sign-Out.md)   | Download and install the AWS Amplify for Godot Engine plugin and use the AuthForm to handle authantication |
-[comment]: <> |  [Create a leaderboard](./Labs/Create-a-Leaderboard.md)  |  | 
-[comment]: <> |  [Customize player attributes](./Labs/Customize-Player-Attributes.md)  |  | 
-[comment]: <> |  [Export for Linux, Windows and macOS](./Labs/Export-for-Linux-macOS-Windows.md)  |  | 
+<!--| Name |Description | -->
+<!--| ------------- | ------------- | -->
+<!--|  [Sign-Up, Sign-In and Sign-Out](./Labs/Sign-Up-Sign-In-and-Sign-Out.md)   | Download and install the AWS Amplify for Godot Engine plugin and use the AuthForm to handle authantication | -->
+<!--|  [Create a leaderboard](./Labs/Create-a-Leaderboard.md)  |  |  -->
+<!--|  [Customize player attributes](./Labs/Customize-Player-Attributes.md)  |  | --> 
+<!--|  [Export for Linux, Windows and macOS](./Labs/Export-for-Linux-macOS-Windows.md)  |  |  -->
 
 ## Resources
 
-[![GitHub release](https://img.shields.io/github/release/aws-amplify/amplify-android.svg)](https://github.com/aws-amplify/amplify-android/releases)
-
-| Name  | Version | Description |
-| --- | --- | --- |
-| [Plugin](https://github.com/aws-samples/amplify-godot-engine-plugin) | [![GitHub release](https://img.shields.io/github/release/aws-samples/amplify-godot-engine-plugin.svg)](https://github.com/aws-samples/amplify-godot-engine-plugin/releases) | The repository provides a Godot Engine plugin to interact with AWS Amplify provisioned AWS resources |
+| Name  | Description |
+| --- | --- |
+| [Plugin](https://github.com/aws-samples/amplify-godot-engine-plugin) | The repository provides a Godot Engine plugin to interact with AWS Amplify provisioned AWS resources |
 | [Custom Build Image](https://github.com/aws-samples/amplify-godot-engine-custom-build-image)  | The repository provides an AWS Amplify custom build image to build, export and deploy Godot Engine projects on AWS |
 | [Template](https://github.com/aws-samples/amplify-godot-engine-template)  | The repository provides an AWS Amplify simple Godot Engine project to get started with building, exporting and deploying Godot Engine projects on AWS  |
 | [Sample](https://github.com/aws-samples/amplify-godot-engine-sample)  | The repository provides an AWS Amplify advanced Godot Engine project to get started with building, exporting and deploying mixed Web and Godot Engine projects on AWS |
