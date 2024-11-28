@@ -24,4 +24,6 @@
 
 # Pricing
 
-- [AWS Amplify](https://aws.amazon.com/amplify/pricing/)
+- [AWS Credits](https://aws.amazon.com/awscredits/)
+- [AWS Amplify Pricing](https://aws.amazon.com/amplify/pricing/)
+- [AWS Pricing Calculator](https://calculator.aws)
