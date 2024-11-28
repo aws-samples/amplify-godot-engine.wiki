@@ -14,6 +14,14 @@
 
 * [GitHub](https://github.com/aws-samples/amplify-godot-engine/discussions)
 
+# Documentation
+
+* [AWS Amplify](https://docs.amplify.aws/)
+* [AWS CDK](https://docs.aws.amazon.com/cdk/v2/guide/getting_started.html)
+* [AWS for Games](https://aws.amazon.com/gametech/)
+* [Custom Game Backend](https://aws.amazon.com/solutions/guidance/custom-game-backend-hosting-on-aws/)
+* [Godot Engine](https://docs.godotengine.org/en/stable/index.html)
+
 # Pricing
 
 - [AWS Amplify](https://aws.amazon.com/amplify/pricing/)
