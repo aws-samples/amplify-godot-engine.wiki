@@ -6,8 +6,8 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 
 | Name  | Description |
 | ------------- | ------------- |
-| [Start a new game](Start-a-New-Game.md) | A quickstart guide to create a pre-configured AWS Amplify project with a Godot Engine game by leveraging a GitHub repository template and deploying it using AWS Amplify. |
-| [Deploy a sample game](Deploy-a-Sample-Game.md) | A quickstart guide to create a pre-configured AWS Amplify projects with a Godot Engine game by leveraging a GitHub repository sample branch and deploying it using AWS Amplify. | 
+| [Start a new game](Start-a-New-Game) | A quickstart guide to create a pre-configured AWS Amplify project with a Godot Engine game by leveraging a GitHub repository template and deploying it using AWS Amplify. |
+| [Deploy a sample game](Deploy-a-Sample-Game) | A quickstart guide to create a pre-configured AWS Amplify projects with a Godot Engine game by leveraging a GitHub repository sample branch and deploying it using AWS Amplify. | 
 
 <!-- ## Labs -->
 
