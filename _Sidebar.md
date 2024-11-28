@@ -16,8 +16,6 @@
 * [Discord (AWS Amplify)](https://discord.gg/jWVbPfC)
 * [Discord (Godot Engine)](https://discord.gg/godotengine)
 
-[![join discord](https://img.shields.io/discord/308323056592486420?logo=discord)](https://discord.gg/jWVbPfC)
-
 # Documentation
 
 * [AWS Amplify](https://docs.amplify.aws/)
