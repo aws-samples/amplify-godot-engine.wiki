@@ -1,5 +1,3 @@
-# Start a New Game - Quickstart
-
 We've created a starter Godot Engine application to help you get started faster. 
 It uses the [First 3D Game](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/) presented in the Godot Engine documentation. 
 First, you will create a repository in your own GitHub account, using our starter Godot Engine template.

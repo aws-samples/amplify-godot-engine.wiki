@@ -1,7 +1,5 @@
 We've created a Godot Engine application to help you see a full working sample.
-
 It uses the [First 3D Game](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/) presented in the Godot Engine documentation. 
-
 Follow the same steps to deply the sample than for the template.
 
 # Quick Start
