@@ -1,6 +1,6 @@
 # Quickstarts
 
-* [Start a New Game](Start-a-New-Game)
+* [Create a New Game](Create-a-New-Game)
 * [Deploy a Sample Game](Deploy-a-Sample-Game)
 
 # Labs
