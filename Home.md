@@ -14,12 +14,13 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 | Name | Description |
 | ------------- | ------------- |
 |  Sign-Up, Sign-In and Sign-Out | COMING SOON |
-<!-- |  [Sign-Up, Sign-In and Sign-Out](Sign-Up-Sign-In-and-Sign-Out) | COMING SOON | -->
 |  Build a leaderboard | COMING SOON |
-<!-- |  [Build a leaderboard](Build-a-Leaderboard.md)  | COMING SOON | -->
 |  Customize player attributes  | COMING SOON |
-<!-- |  [Customize player attributes](Customize-Player-Attributes.md)  | COMING SOON | -->
 |  Export for Linux, Windows and macOS | COMING SOON | 
+
+<!-- |  [Sign-Up, Sign-In and Sign-Out](Sign-Up-Sign-In-and-Sign-Out) | COMING SOON | -->
+<!-- |  [Build a leaderboard](Build-a-Leaderboard.md)  | COMING SOON | -->
+<!-- |  [Customize player attributes](Customize-Player-Attributes.md)  | COMING SOON | -->
 <!-- |  [Export for Linux, Windows and macOS](Export-for-Linux-macOS-Windows.md) | COMING SOON | -->
 
 ## Talks
