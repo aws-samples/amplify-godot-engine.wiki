@@ -36,9 +36,12 @@ If you have a question or you want to discuss with the AWS Amplify for Godot Eng
 
 ## Pricing
 
-You can find all details on the AWS Amplify pricing model [here](https://aws.amazon.com/amplify/pricing/).
+AWS Amplify has a [Free Tier](https://aws.amazon.com/amplify/pricing/) which makes low traffic applications very cost effective.
+You can find all details on the [AWS Amplify Pricing](https://aws.amazon.com/amplify/pricing/).
 
-AWS Amplify has a Free Tier which makes low traffic applications very cost effective.
+[AWS Credits](https://aws.amazon.com/awscredits/) programs can help you build your projects.
+
+You can also estimate your project costs with the [AWS Pricing Calculator](https://calculator.aws/)
 
 [![GetStarted Button]][GetStarted Link]
 
