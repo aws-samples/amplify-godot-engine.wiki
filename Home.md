@@ -9,14 +9,18 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 | [Create a new game](Create-a-New-Game) | A quickstart guide to create a pre-configured AWS Amplify project with a Godot Engine game by leveraging a GitHub repository template and deploying it using AWS Amplify. |
 | [Deploy a sample game](Deploy-a-Sample-Game) | A quickstart guide to create a pre-configured AWS Amplify projects with a Godot Engine game by leveraging a GitHub repository sample branch and deploying it using AWS Amplify. | 
 
-<!-- ## Labs -->
+## Labs
 
-<!--| Name |Description | -->
-<!--| ------------- | ------------- | -->
-<!--|  [Sign-Up, Sign-In and Sign-Out](./Labs/Sign-Up-Sign-In-and-Sign-Out.md)   | Download and install the AWS Amplify for Godot Engine plugin and use the AuthForm to handle authantication | -->
-<!--|  [Create a leaderboard](./Labs/Create-a-Leaderboard.md)  |  |  -->
-<!--|  [Customize player attributes](./Labs/Customize-Player-Attributes.md)  |  | --> 
-<!--|  [Export for Linux, Windows and macOS](./Labs/Export-for-Linux-macOS-Windows.md)  |  |  -->
+| Name | Description |
+| ------------- | ------------- |
+|  Sign-Up, Sign-In and Sign-Out | COMING SOON |
+<!-- |  [Sign-Up, Sign-In and Sign-Out](Sign-Up-Sign-In-and-Sign-Out) | COMING SOON | -->
+|  Build a leaderboard | COMING SOON |
+<!-- |  [Build a leaderboard](Build-a-Leaderboard.md)  | COMING SOON | -->
+|  Customize player attributes  | COMING SOON |
+<!-- |  [Customize player attributes](Customize-Player-Attributes.md)  | COMING SOON | -->
+|  Export for Linux, Windows and macOS | COMING SOON | 
+<!-- |  [Export for Linux, Windows and macOS](Export-for-Linux-macOS-Windows.md) | COMING SOON | -->
 
 ## Talks
 
