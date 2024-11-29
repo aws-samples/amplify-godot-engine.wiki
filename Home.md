@@ -18,6 +18,12 @@ AWS Amplify for [Godot Engine](https://godotengine.org/) provides developers wit
 <!--|  [Customize player attributes](./Labs/Customize-Player-Attributes.md)  |  | --> 
 <!--|  [Export for Linux, Windows and macOS](./Labs/Export-for-Linux-macOS-Windows.md)  |  |  -->
 
+## Talks
+
+| Name |Description |
+| ------------- | ------------- |
+| [GodotCon 2024](https://www.youtube.com/watch?v=hz_s20nbWGs)| AWS for Games is a dedicated AWS team focusing on gaming customers. In this session we will explain how game developers can quick start a game with the Godot Engine on AWS. AWS Amplify is everything you need to build web, mobile apps and more. Easy to start, easy to scale. We will explain how you can use AWS Amplify to build, deploy and run a Godot Game on AWS in less than 5 minutes… and it is all open source! |
+
 ## Resources
 
 | Name  | Version | Description |
