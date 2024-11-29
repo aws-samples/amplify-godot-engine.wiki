@@ -3,6 +3,10 @@
 * [Create a New Game](Create-a-New-Game)
 * [Deploy a Sample Game](Deploy-a-Sample-Game)
 
+# Talks
+
+* [GodotCon 2024](https://www.youtube.com/watch?v=hz_s20nbWGs)
+
 # Resources
 
 * [Plugin](https://github.com/aws-samples/amplify-godot-engine-plugin)
